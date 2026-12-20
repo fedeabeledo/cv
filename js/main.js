@@ -373,7 +373,7 @@ function setupReveal() {
 
 function greet() {
   const style =
-    "color:#9CC29A;font-family:ui-monospace,monospace;font-size:12px";
+    "color:#D8D2C6;font-family:ui-monospace,monospace;font-size:12px";
   console.log("%cfede@portfolio:~$ whoami", style);
   console.log("%cFederico Abeledo — cybersecurity · GRC · curious builder", style);
 }
