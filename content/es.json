@@ -143,8 +143,9 @@
         "code": "SC-900",
         "name": "Microsoft Security, Compliance, and Identity Fundamentals",
         "issuer": "Microsoft",
-        "year": null,
-        "inProgress": true
+        "year": "2026",
+        "inProgress": false,
+        "badgeUrl": "https://learn.microsoft.com/api/credentials/share/en-us/FedericoAbeledo-1350/B5014619EBFD74D8?sharingId=74018666FFA732BB"
       },
       {
         "code": "AZ-900",
